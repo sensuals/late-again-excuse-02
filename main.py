@@ -1,16 +1,16 @@
 """Write one excuse for arriving late.
 
-Security scanned the badge at 8:52 and marked its owner a
-visitor in his own office, so he now needs an escort just to
-sit in this room. The line is written to /output/entry.txt
-for the judge.
+He helped the driver fold the ramp on his 8:52 bus; the
+driver thanked him, closed the doors, and drove his empty
+seat to work without him. The line is written to
+/output/entry.txt for the judge.
 """
 
 import os
 
 ENTRY = (
-    "Sorry, security scanned my badge at 8:52, marked me a "
-    "visitor in my own office, and I now need an escort to sit here."
+    "I helped the driver fold the ramp on my 8:52 bus, he thanked me, "
+    "closed the doors, and drove my empty seat to work."
 )
 
 
